@@ -1,12 +1,15 @@
 # bob's game online
 
-This repository is a **name placeholder** — it currently holds only this
-README and no code.
+This repository is the **ecosystem portal and governance hub** for
+bob's game online — vision, roadmap, tasks, deploy specs, and version
+truth. It holds no engine code by design; the playable code lives in
+the sisters below.
 
 ## Status
 
-**Parked / placeholder.** Created 2026-06-19; the only other commit is a
-README rewrite on 2026-10-22. No code has ever been pushed here.
+**Active governance hub (v0.1.0).** Created 2026-06-19 as a placeholder
+pointer; README rewritten 2026-10-22; Phase 1 governance suite released
+2026-11-04 (`VERSION.md` `0.1.0`). No engine code lives here by design.
 
 ## Where the actual code lives
 

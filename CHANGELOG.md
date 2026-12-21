@@ -17,5 +17,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `DEPLOY.md`: Complete deployment guide for Web Client, Java Server, and Docker Compose stack.
   - `IDEAS.md`: Aggressive suggestions for WebAssembly porting, Tauri system tray app, and P2P sharding.
   - `HANDOFF.md`: Context preservation and transition instructions for successor agents.
-- Custom verification tool `/home/jules/self_created_tools/validate_docs.py` to validate documentation and version integrity.
+- Custom verification tool `tools/validate_docs.py` to validate documentation and version integrity.
 - Detailed navigation guide in `README.md`.

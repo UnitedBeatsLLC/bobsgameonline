@@ -23,6 +23,6 @@
 - [ ] Wire desktop / system tray controls for local server daemon monitoring and graceful quit.
 
 ## Phase 4: Asset Pipeline & Monorepo Submodule Integration
-- [ ] Link `bobsgameonlinejava`, `bobsgameweb`, and `okgame` under the `bg` umbrella workspace via git submodules or package workspaces.
+- [ ] Link `bobsgameonlinejava`, `bobsgameweb`, and `okgame` under the `bg` umbrella workspace via git submodules or package workspaces (linkage lives in `bg`; this hub stays pointer-only per `TODO.md`).
 - [ ] Standardize tile, sprite, and sound effect pipelines into cross-engine asset formats.
 - [ ] Automate continuous deployment pipelines for web builds and server container images.
