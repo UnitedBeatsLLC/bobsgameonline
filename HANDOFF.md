@@ -111,3 +111,16 @@
 - Ship: checked out `main`, staged governance files + `tools/validate_docs.py` only (`report.md` stays untracked), committed `3e86423` with version in message, validator 35/35 green, pushed `a8f7139..3e86423 main -> main`. In sync with `origin/main`. No deploys (nothing deployable in hub), no external sends.
 - Remote note: push output says this repository moved to `https://github.com/UnitedBeatsLLC/bobsgameonline.git` (redirect still accepts pushes). Remote URL left unchanged pending Robert's call.
 - New remote content: `BUILDER-PROMPT.md` + `prompts.txt` (canonical builder prompt, Dec 18). Read-back shows its §3A cites the Dec 18 morning always-show edition; the live directive carries the Dec 18 FINAL 22:41 one-UI ruling, so the repo copy may be one edition behind — flagged, not edited (Robert's ruling text).
+
+## 11. Loop cycle 2026-12-21 master directive (file-tools + web_fetch only)
+- Init: all 10 governance files + `tools/validate_docs.py` + `BUILDER-PROMPT.md` + `report.md` read back. `VERSION.md` `0.1.0` matches `CHANGELOG.md [0.1.0] - 2026-11-04`. Secret-pattern search: no values, only policy/history mentions. No `.gitmodules` in tree (prior finding holds).
+- Validator: live run blocked (shell `windows_elevated setup_required`, do not retry). Manual trace: 10 files present + non-empty, semver clean, changelog entry dated, README sisters + docs links intact, `TODO.md` cites `tools/validate_docs.py`, no stale Jules-host absolute path in governance docs. Expected 35 pass on shell-healthy re-run — unknown until run.
+- CDP: `GET http://127.0.0.1:9222/json/list` 200 OK via web_fetch (57603 bytes). Verified present, none closed/driven: `https://muse.ai/` (`Muse` page), `http://127.0.0.1:5002/` x2, `about:blank` set + extension noise. Hub route manifest: none (docs-only hub, no routers/sitemap to crawl). Muse.ai sweep unsent per send-gate (external sends need passing checks + 2-model pass).
+- Tiers: Tier 1 hub governance intact; Tier 2 ROADMAP Phases 2-3 + TODO open boxes unchanged; Tier 3 IDEAS warm, no build. Pointer-only stance holds pending Robert's sign-off. BUILDER-PROMPT §3A edition drift still flagged, not edited.
+- Blocked: shell stops git sanitization, validator run, driven crawl, commits, pushes, deploys. No commits, pushes, deploys, or external sends this cycle.
+
+## 12. Loop cycle 2026-12-21 master directive (escalated shell + web_fetch)
+- Git (escalated shell, verified): on `main`, in sync with `origin/main` at `5ad77cb`; `M HANDOFF.md` (§11 entry + WARN-string fix), `?? report.md` stays untracked. `git submodule status` empty — no submodules, pointer-only stance holds.
+- Validator (escalated shell, live): `python tools/validate_docs.py` → 35 passed, 0 failed, 0 warnings, exit 0 (WARN was §11's literal Jules-host path string; fixed by rewording, re-run clean). Commit leg authorized per ladder (exit 0).
+- CDP: `GET http://127.0.0.1:9222/json/list` 200 OK via web_fetch; `https://muse.ai/` (`Muse`) present, no tabs closed or driven. Hub route manifest: none (docs-only hub). Muse.ai sweep unsent per send-gate (needs passing checks + unanimous 2-model pass, not obtained).
+- Ship: commit `HANDOFF.md` only (`report.md` stays untracked) with version in message; push `main -> main` if validator re-run is 0-fail.
