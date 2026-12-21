@@ -138,3 +138,11 @@
 - CDP (verified, none closed/driven): `GET http://127.0.0.1:9222/json/list` 200 OK via web_fetch; `https://muse.ai/` page present plus local targets. Hub route manifest: none (docs-only hub, no routers/sitemap to crawl). Muse.ai sweep unsent per send-gate.
 - Gap audit: dashboard consolidation, Lifecycle > Telemetry > Moderation > World > Config ordering, per-control tooltips, tray integration, protocol alignment + typed interfaces + headless harness, env-configured hosts, WS handshake — all still open in `ROADMAP.md` Phases 2–3 / `TODO.md`, sister-repo scope. `VERSION.md` `0.1.0` matches `CHANGELOG.md [0.1.0] - 2026-11-04`. No version drift, no secrets values.
 - Tiers: Tier 1 hub green; Tier 2 specs open in sisters; Tier 3 `IDEAS.md` warm, no build.
+
+## 15. Loop cycle 2026-12-21 master directive (autonomy ladder, verified)
+- Git (escalated shell, verified): on `main`, in sync with `origin/main` at `d894983` after `fetch --prune`; no local AI branches (only `main` + remote `origin/governance-v0.1.0-*`, already merged, left alone); `git submodule status` empty, pointer-only stance holds; `report.md` stays untracked.
+- Validator (escalated shell, live): `python tools/validate_docs.py` → 35 passed, 0 failed, 0 warnings, exit 0 (pre-edit). Re-run after edits before commit per ladder.
+- CDP (verified, none closed/driven): `GET http://127.0.0.1:9222/json/list` 200 OK; `https://muse.ai/` (`Muse`) present plus local targets (3200 Borg, 3106 RealEstateCRM, 5002 Emperor Musk x2, 3000 radio x3, 7779 HyperNexus, 18081 libjruntime, unitedbeats admin). Hub route manifest: none (docs-only hub). Muse.ai sweep unsent per send-gate (external sends need 2-model pass).
+- Fix: `BUILDER-PROMPT.md` §3A slot aligned to Dec 18 FINAL 22:41 one-UI ruling (was one edition behind the morning always-show text); now matches the §116 canonical v3 section and the live directive. `prompts.txt` untouched (Robert's hash-pinned canonical, not mine to rewrite).
+- Tiers reaffirmed: Tier 1 hub governance (this fix); Tier 2 ROADMAP Phases 2-3 + TODO open boxes unchanged, sister scope; Tier 3 IDEAS warm, no build.
+- Secrets: regex search found policy/history mentions only, no values. No commits yet this cycle — commit BUILDER-PROMPT + HANDOFF only after validator re-run is green.
