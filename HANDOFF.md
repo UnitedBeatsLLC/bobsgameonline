@@ -146,3 +146,11 @@
 - Fix: `BUILDER-PROMPT.md` §3A slot aligned to Dec 18 FINAL 22:41 one-UI ruling (was one edition behind the morning always-show text); now matches the §116 canonical v3 section and the live directive. `prompts.txt` untouched (Robert's hash-pinned canonical, not mine to rewrite).
 - Tiers reaffirmed: Tier 1 hub governance (this fix); Tier 2 ROADMAP Phases 2-3 + TODO open boxes unchanged, sister scope; Tier 3 IDEAS warm, no build.
 - Secrets: regex search found policy/history mentions only, no values. No commits yet this cycle — commit BUILDER-PROMPT + HANDOFF only after validator re-run is green.
+
+## 16. Loop cycle 2026-12-21 master directive (autonomy ladder, verified)
+- Identity: Muse Code powered by Muse Spark.
+- Git (escalated shell, verified): `fetch --prune` clean, on `main`, in sync with `origin/main` at `ccc077a`; no local AI branches (only `main` + remote `origin/governance-v0.1.0-*`, already merged, left alone); `git submodule status` empty, pointer-only stance holds; tracked tree clean except untracked `report.md` (stays untracked).
+- Validator (escalated shell, live pre-edit): `python tools/validate_docs.py` → 35 passed, 0 failed, 0 warnings, exit 0. Commit leg authorized per ladder; re-run after this edit before commit.
+- CDP (verified, none closed/driven): `GET http://127.0.0.1:9222/json/list` 200 OK via web_fetch; `https://muse.ai/` (`Muse`) present plus local targets (3200 Borg, 3106 RealEstateCRM, 5002 Emperor Musk x2, 3000 radio x3, 7779 HyperNexus, 18081 libjruntime, unitedbeats admin). Hub route manifest: none — router search finds only directive text, no implementation routes/sitemap to crawl. Muse.ai sweep unsent per send-gate (external sends need unanimous 2-model pass, not obtained).
+- Tiers: Tier 1 hub governance green; Tier 2 ROADMAP Phases 2-3 + TODO open boxes unchanged, sister scope pending Robert's placement call; Tier 3 IDEAS warm, no build.
+- Gaps: dashboard consolidation, Lifecycle ordering, tooltips, tray, protocol alignment + typed interfaces + headless harness, env hosts, WS handshake — all open in sisters. `VERSION.md 0.1.0` matches `CHANGELOG.md [0.1.0] - 2026-11-04`. Secrets: policy/history mentions only, no values.
