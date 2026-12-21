@@ -124,3 +124,10 @@
 - Validator (escalated shell, live): `python tools/validate_docs.py` → 35 passed, 0 failed, 0 warnings, exit 0 (WARN was §11's literal Jules-host path string; fixed by rewording, re-run clean). Commit leg authorized per ladder (exit 0).
 - CDP: `GET http://127.0.0.1:9222/json/list` 200 OK via web_fetch; `https://muse.ai/` (`Muse`) present, no tabs closed or driven. Hub route manifest: none (docs-only hub). Muse.ai sweep unsent per send-gate (needs passing checks + unanimous 2-model pass, not obtained).
 - Ship: commit `HANDOFF.md` only (`report.md` stays untracked) with version in message; push `main -> main` if validator re-run is 0-fail.
+
+## 13. Loop cycle 2026-12-21 master directive (autonomy ladder, verified)
+- Git (escalated shell, verified): on `main`, in sync with `origin/main` at `c81c210` after fetch prune; no local AI branches; submodule status empty, pointer-only holds; `report.md` stays untracked.
+- Validator (escalated shell, live): `python tools/validate_docs.py` gives 35 passed, 0 failed, 0 warnings, exit 0. Commit leg authorized.
+- CDP (verified, none closed/driven): list 200 OK; `https://muse.ai/` present plus local targets. Hub route manifest: none (docs-only hub). Muse.ai sweep unsent per send-gate.
+- Tiers: Tier 1 hub green; Tier 2 specs open in sisters; Tier 3 IDEAS warm. BUILDER-PROMPT edition drift still flagged, not edited.
+- Secrets: regex search found policy mentions only, no values.
