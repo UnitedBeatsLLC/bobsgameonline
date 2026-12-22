@@ -223,3 +223,11 @@
 - Tiers: Tier 1 hub green (this entry); Tier 2 ROADMAP Phases 2-3 + TODO open boxes unchanged, sister scope; Tier 3 IDEAS warm, no build.
 - Gaps: dashboard consolidation, Lifecycle ordering, tooltips, tray, protocol alignment + typed interfaces + headless harness, env hosts, WS handshake - all open in sisters. `VERSION.md 0.1.0` matches `CHANGELOG.md [0.1.0] - 2026-11-04`. Secrets: policy/history mentions only, no values.
 - Ship: commit `HANDOFF.md` only (`report.md` stays untracked) with version in message after validator re-run is green; push `main -> main`.
+
+## 25. Loop cycle 2026-12-22 master directive (file-tools + web_fetch, escalated git/validator pending)
+- Identity: Muse Code powered by Muse Spark.
+- Init: gamedev skill loaded first per mandate; hub holds no engine code by design so no build wave here. All 10 governance files + `tools/validate_docs.py` + `BUILDER-PROMPT.md` read back. `VERSION.md` `0.1.0` matches `CHANGELOG.md [0.1.0] - 2026-11-04`. No `.gitmodules`, no routers/sitemap — docs-only hub confirmed. Secret-pattern search: zero hits.
+- TODO/ROADMAP sync: no drift — dashboard consolidation, Lifecycle ordering, tooltips, tray, protocol alignment + typed interfaces + headless harness, env hosts, WS handshake all map to open `ROADMAP.md` Phases 2-4 / `TODO.md` boxes, sister scope. No edits needed.
+- CDP (verified list-only, none closed/driven): `GET http://127.0.0.1:9222/json/list` 200 OK via web_fetch (23355 bytes); verified present = 5222 frontend, 4176 DANCE Controller, 5199 LiquidGov x4, 8888 Assistant, 4174 MasterBeat, 4173 Lattice wallet, 3200 Borg, unitedbeats admin, 18081 libjruntime, 3106 RealEstateCRM, 5002 Emperor Musk x2, 3000 radio, 7779 HyperNexus, about:blank set + extension noise. No `https://muse.ai/` page this pass. Hub route manifest: none. Muse.ai sweep unsent per send-gate (needs passing checks + unanimous 2-model pass; no tab driven).
+- Tiers: Tier 1 hub governance (this entry); Tier 2 specs open in sisters pending Robert's placement call; Tier 3 IDEAS warm, no build. Pointer-only stance holds.
+- Ship: escalated fetch + validator verified green (35/35, exit 0); commit + push HANDOFF.md only. `report.md` stays untracked. No deploys, no external sends.
